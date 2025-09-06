@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Digital portfolio </title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Portfolio</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: 'Poppins', sans-serif;
+
+    }
+
+    body {
+
+      background: #fff;
+
+      color: #333;
+
+      line-height: 1.6;
+
+    }
+
+    header {
+
+      background: pink;
+
+      color: #fff;
+
+      padding: 20px 0;
+
+      position: fixed;
+
+      width: 100%;
+
+      top: 0;
+
+      z-index: 1000;
+
+    }
+
+    header nav {
+
+      display: flex;
+
+      justify-content: space-around;
+
+      align-items: center;
+
+    }
+
+    header nav a {
+
+      color: blue;
+
+      text-decoration: none;
+
+      margin: 0 15px;
+
+      font-size: 16px;
+
+      transition: 0.3s;
+
+    }
+
+    header nav a:hover {
+
+      color: orange;
+
+    }
+
+    .hero {
+
+      height: 100vh;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      flex-direction: column;
+
+      background: linear-gradient(to right,pink, red,pink);
+
+      color: yellow;
+
+      text-align: center;
+
+      padding: 20px;
+
+    }
+
+    .hero h1 {
+
+      font-size: 3rem;
+
+      margin-bottom: 10px;
+
+    }
+
+    .hero p {
+
+      font-size: 1.2rem;
+
+    }
+
+    section {
+
+      padding: 60px 20px;
+
+      max-width: 1000px;
+
+      margin: auto;
+
+    }
+
+    .about, .portfolio, .contact {
+
+      margin-top: 60px;
+
+    }
+
+    .portfolio-items {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .portfolio-items div {
+
+      background: pink;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+
+      transition: transform 0.3s;
+    }
+
+    .portfolio-items div:hover {
+
+      transform: scale(1.05);
+
+    }
+
+    form {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 15px;
+
+    }
+
+    input, textarea, button {
+
+      padding: 10px;
+
+      border: 1px solid #ccc;
+
+      border-radius: 6px;
+
+      font-size: 1rem;
+
+    }
+
+    button {
+
+      background: #ff5722;
+
+      color: #fff;
+
+      border: none;
+
+      cursor: pointer;
+
+      transition: 0.3s;
+
+    }
+
+    button:hover {
+
+      background: #e64a19;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      background: #222;
+
+      color: #fff;
+
+      margin-top: 40px;
+
+    }
+   
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <nav>
+
+      <a href="#home">Home</a>
+
+      <a href="#about">About</a>
+
+      <a href="#portfolio">Portfolio</a>
+      
+      <a href="#Skill">Skill</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <section class="hero" id="home">
+
+    <h1>Hello, I'm Vinothini</h1>
+
+    <p>Front-End Developer | Designer | Creator</p>
+
+  </section>
+
+  <section class="about" id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      I am a passionate front-end developer skilled in HTML, CSS, and JavaScript.
+
+      I love creating beautiful and functional websites that provide great user experiences.
+
+    </p>
+
+  </section>
+
+  <section class="portfolio" id="portfolio">
+
+    <h2>My Projects</h2>
+
+    <div class="portfolio-items">
+
+      <div>
+
+        <h3>Project 1</h3>
+
+        <p>A responsive website built with HTML, CSS, and JS.</p>
+
+      </div>
+
+      <div>
+
+        <h3>Project 2</h3>
+
+        <p>An interactive portfolio page with animations.</p>
+
+      </div>
+
+      <div>
+
+        <h3>Project 3</h3>
+
+        <p>A simple JavaScript game application.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+  
+  <section class="Skill" id="Skill">
+    
+    <h2>Skill</h2>
+    
+    <div class="Skill-items">
+      
+      <div>
+   
+           <h3>python</h3>
+             
+           <h3>C++</h3>
+           
+          <h3>Java</h3>
+           
+        </div>
+      
+        </section>
+
+  <section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <footer>
+
+    <p>© 2025 Vinothini All Rights Reserved</p>
+
+  </footer>
+
+  <script>
+
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+
+      e.preventDefault();
+
+      alert("Thank you, " + document.getElementById('name').value + "! Your message has been sent.");
+
+      this.reset();
+
+    });
+
+  </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
